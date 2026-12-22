@@ -7,7 +7,7 @@
     ),
     "version": "19.0.1.9.1",
     "category": "Human Resources",
-    "author": "Xtendoo, Tecnativa",
+    "author": "Xtendoo",
     "website": "https://www.xtendoo.es",
     "license": "LGPL-3",
     "depends": ["base", "hr", "mail", "auth_signup", "report_xlsx"],
